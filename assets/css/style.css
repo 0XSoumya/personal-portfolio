@@ -336,6 +336,16 @@ main {
   border-radius: 20px;
 }
 
+.avatar-placeholder {
+  display: grid;
+  width: 80px;
+  height: 80px;
+  place-items: center;
+  color: var(--orange-yellow-crayola);
+  font-size: 24px;
+  font-weight: var(--fw-600);
+}
+
 .info-content .name {
   color: var(--white-2);
   font-size: var(--fs-3);
@@ -1339,7 +1349,11 @@ textarea.form-input::-webkit-resizer { display: none; }
 
   .avatar-box { border-radius: 30px; }
 
-  .avatar-box img { width: 120px; }
+  .avatar-box img,
+  .avatar-placeholder {
+    width: 120px;
+    height: 120px;
+  }
 
   .info-content .name { margin-bottom: 15px; }
 
@@ -1835,7 +1849,11 @@ textarea.form-input::-webkit-resizer { display: none; }
 
   .sidebar-info { flex-direction: column; }
 
-  .avatar-box img { width: 150px; }
+  .avatar-box img,
+  .avatar-placeholder {
+    width: 150px;
+    height: 150px;
+  }
 
   .info-content .name {
     white-space: nowrap;
