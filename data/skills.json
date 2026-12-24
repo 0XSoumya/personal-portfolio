@@ -1,0 +1,28 @@
+{
+  "categories": [
+    {
+      "name": "Programming",
+      "items": ["Python", "JavaScript", "SQL", "HTML", "CSS"]
+    },
+    {
+      "name": "AI and machine learning",
+      "items": ["LLMs", "Generative AI", "RAG", "Embeddings", "AI evaluation", "OCR"]
+    },
+    {
+      "name": "LLM application development",
+      "items": ["LangChain", "LangGraph", "Prompt workflows", "AI agents", "Conversational memory"]
+    },
+    {
+      "name": "Backend and APIs",
+      "items": ["FastAPI", "REST APIs", "Python services"]
+    },
+    {
+      "name": "Databases and retrieval",
+      "items": ["MongoDB", "MongoDB Atlas", "FAISS", "BM25", "Voyage AI embeddings", "Vector search"]
+    },
+    {
+      "name": "Developer tools",
+      "items": ["Git", "GitHub", "GitHub Pages", "Local HTTP servers"]
+    }
+  ]
+}

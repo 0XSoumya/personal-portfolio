@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "title": "AI Pre-Interview Preparation Platform",
+      "period": "Project",
+      "description": "Technical project exploring LangGraph workflows, hybrid retrieval, resume parsing, interview preparation, and structured reporting."
+    },
+    {
+      "title": "Medical Research Assistant",
+      "period": "Project",
+      "description": "Technical project exploring grounded RAG, query expansion, hybrid retrieval, reranking, conversational memory, and citation-aware answers."
+    }
+  ]
+}

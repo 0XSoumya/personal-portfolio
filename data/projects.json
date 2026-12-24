@@ -1,0 +1,26 @@
+{
+  "projects": [
+    {
+      "id": "ai-pre-interview-platform",
+      "title": "AI Pre-Interview Preparation Platform",
+      "summary": "A preparation platform that uses LLM workflows and retrieval to help candidates prepare for company- and role-specific interviews.",
+      "tech": ["LangGraph", "FastAPI", "MongoDB", "FAISS", "Voyage AI", "BM25"],
+      "image": "./assets/images/ai-placeholder.svg",
+      "imageAlt": "Abstract placeholder preview for the AI pre-interview platform",
+      "caseStudy": "./content/projects/ai-pre-interview-platform.md",
+      "github": "",
+      "demo": ""
+    },
+    {
+      "id": "medical-research-assistant",
+      "title": "Medical Research Assistant",
+      "summary": "A conversational retrieval assistant for exploring medical research literature and producing citation-grounded answers.",
+      "tech": ["LangGraph", "RAG", "FastAPI", "MongoDB Atlas", "FAISS", "Voyage AI"],
+      "image": "./assets/images/ai-placeholder.svg",
+      "imageAlt": "Abstract placeholder preview for the medical research assistant",
+      "caseStudy": "./content/projects/medical-research-assistant.md",
+      "github": "",
+      "demo": ""
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "[Your Name]",
+  "initials": "YN",
+  "role": "AI Engineer",
+  "location": "Generative AI & RAG",
+  "email": "hello@yourdomain.com",
+  "introduction": "I am a recent B.Tech graduate in Computer Science and Engineering, specializing in Artificial Intelligence and Machine Learning. I build practical AI-powered applications with large language models, retrieval systems, and Python backends.",
+  "summary": "My engineering interests include RAG, agentic workflows, LangChain and LangGraph, embeddings and vector databases, AI application evaluation, and intelligent document processing.",
+  "focus": [
+    "LLM applications and agentic workflows",
+    "Retrieval-Augmented Generation",
+    "Python APIs and backend systems",
+    "Hybrid retrieval and reranking",
+    "AI evaluation and reliability",
+    "OCR and document intelligence"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/0XSoumya",
+      "primary": false
+    },
+    {
+      "label": "LinkedIn",
+      "url": "",
+      "primary": false
+    },
+    {
+      "label": "View projects",
+      "url": "#projects",
+      "primary": true
+    }
+  ]
+}
