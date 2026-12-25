@@ -1,28 +1,49 @@
 {
   "categories": [
     {
-      "name": "Programming",
-      "items": ["Python", "JavaScript", "SQL", "HTML", "CSS"]
+      "name": "Programming & data",
+      "description": "Languages and hands-on data work.",
+      "items": ["Python", "C++", "JavaScript", "SQL", "HTML", "CSS", "Data manipulation and analysis", "Data processing and transformation"]
     },
     {
-      "name": "AI and machine learning",
-      "items": ["LLMs", "Generative AI", "RAG", "Embeddings", "AI evaluation", "OCR"]
+      "name": "Machine learning & data science",
+      "description": "Exploration, modeling, and model assessment.",
+      "items": ["Machine Learning", "Deep Learning", "Natural Language Processing", "Exploratory Data Analysis", "Data visualization", "Model development and experimentation", "Model evaluation"]
     },
     {
-      "name": "LLM application development",
-      "items": ["LangChain", "LangGraph", "Prompt workflows", "AI agents", "Conversational memory"]
+      "name": "Generative AI & LLM engineering",
+      "description": "Building language-model applications and retrieval-augmented systems.",
+      "items": ["Large Language Models", "Generative AI", "Prompt Engineering", "LLM Application Development", "LangChain", "LangGraph", "Retrieval-Augmented Generation (RAG)", "Embeddings", "Vector Search", "Hybrid Retrieval", "Reranking", "Query Expansion", "Conversational Memory", "Structured Outputs", "Tool Calling"]
     },
     {
-      "name": "Backend and APIs",
-      "items": ["FastAPI", "REST APIs", "Python services"]
+      "name": "Agentic AI & workflows",
+      "description": "Stateful orchestration, tool use, and conversational applications.",
+      "items": ["AI Agents", "Agentic Workflows", "Multi-step LLM Workflows", "Tool Integration", "State Management", "Workflow Orchestration", "Conversational AI", "Voice AI / Voice Agents"]
     },
     {
-      "name": "Databases and retrieval",
-      "items": ["MongoDB", "MongoDB Atlas", "FAISS", "BM25", "Voyage AI embeddings", "Vector search"]
+      "name": "Evaluation & reliability",
+      "description": "Methods and tools for assessing retrieval and LLM outputs; no unmeasured production evaluation results are claimed.",
+      "items": ["LLM Evaluation", "RAG Evaluation", "Retrieval Quality", "Faithfulness and Groundedness", "Evaluation Datasets", "Golden Datasets", "Offline Evaluation", "Online Evaluation Concepts", "DeepEval", "G-Eval", "LangSmith", "RAG Triad"]
     },
     {
-      "name": "Developer tools",
-      "items": ["Git", "GitHub", "GitHub Pages", "Local HTTP servers"]
+      "name": "Backend & application engineering",
+      "description": "API services, persistence, and application integrations.",
+      "items": ["FastAPI", "REST APIs", "Python Backend Development", "MongoDB", "MongoDB Atlas", "Authentication and API integration"]
+    },
+    {
+      "name": "Retrieval & document intelligence",
+      "description": "Search and structured information extraction from documents.",
+      "items": ["FAISS", "BM25", "Voyage AI", "Information Retrieval", "OCR", "Intelligent Document Processing", "Structured Data Extraction", "Document Processing Pipelines"]
+    },
+    {
+      "name": "Tools, infrastructure & deployment",
+      "description": "Development environments, deployment platforms, and analytics tools.",
+      "items": ["Git", "GitHub", "GitHub Pages", "Docker", "Render", "Vercel", "Google Colab", "GitHub Codespaces", "uv", "Power BI"]
+    },
+    {
+      "name": "Additional tools & exposure",
+      "description": "Tools encountered in experiments and adjacent application work.",
+      "items": ["Groq", "Gemini", "Mistral", "LiveKit", "Murf", "n8n", "Shopify"]
     }
   ]
 }

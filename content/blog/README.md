@@ -1,9 +1,10 @@
-# Blog content
+# Article content
 
-The blog section is intentionally not published in the navigation until real articles are available.
+The independent articles section is available at `articles.html` and remains outside the primary navigation. It shows a quiet empty state until real articles are published.
 
-Add future posts by:
+Publish an article by:
 
-1. Creating a Markdown file in this directory.
-2. Adding a metadata entry to `data/posts.json`.
-3. Enabling a blog section in the main navigation when desired.
+1. Creating a Markdown file under `content/articles/`.
+2. Adding metadata with a unique slug and content path to `data/posts.json`.
+
+An article can be independent or optionally reference a project. Do not add placeholder articles.

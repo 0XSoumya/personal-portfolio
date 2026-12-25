@@ -1,55 +1,51 @@
-# Medical Research Assistant
+## Project overview
 
-## Overview
+The Medical Research Assistant is a conversational AI project for exploring medical research literature and responding to questions using retrieved context. Its documented design focuses on grounding answers in sources and retaining conversational context for follow-up questions.
 
-The Medical Research Assistant is a conversational AI project for exploring medical research literature and answering questions with retrieved context. It is designed around grounded, citation-aware responses.
+It is a research-literature exploration tool, not a clinical decision system.
 
-## Problem statement
+## Problem and goals
 
-Medical literature is large and specialized. This project explores how retrieval and generation can help users find relevant evidence and understand its context without presenting unsupported conclusions.
+Medical research is large and specialized. The project explores whether natural-language retrieval and generation can help users locate relevant literature and understand its context without presenting unsupported conclusions.
 
-## Motivation and objectives
+The documented goals are to:
 
-- Support natural-language questions about research literature.
-- Ground responses in retrieved sources.
-- Compare dense and sparse retrieval methods.
-- Preserve conversational context across follow-up questions.
+- Accept natural-language questions about research literature.
+- Retrieve relevant material and connect generated responses to sources.
+- Combine dense and sparse retrieval approaches.
+- Retain conversational context between follow-up questions.
 
-## Architecture and technical approach
+## System architecture
 
-The project uses LangGraph for workflow orchestration, FastAPI for application services, and MongoDB Atlas for stored application data. Retrieval uses FAISS with Voyage AI embeddings and includes query expansion, hybrid retrieval, and reranking.
+The application uses **LangGraph** for conversational workflow orchestration, **FastAPI** for application services, and **MongoDB Atlas** for stored application data. Its retrieval path combines **FAISS** vector search over **Voyage AI** embeddings with sparse retrieval and reranking.
 
-The assistant combines conversational memory with retrieval and response generation. Citations are intended to keep answers connected to the supporting literature.
+The documented flow includes query expansion, hybrid retrieval, reranking, response generation, and conversational memory. Supported source collections, deployment topology, and service configuration have not been provided.
 
-## Key implementation areas
+## Technical implementation
 
-- LangGraph-based conversational workflows
-- Query expansion
-- Hybrid dense and sparse retrieval
-- FAISS vector search
-- Voyage AI embeddings
-- Reranking
-- MongoDB Atlas integration
-- Citation-grounded response generation
-- Conversational memory
+### Query and retrieval
 
-## Engineering decisions
+Query expansion is used before retrieval. The design combines dense vector search and sparse retrieval, with reranking to reorder candidate results. These stages can improve coverage and relevance, but no evaluation results have been provided to quantify their effect.
 
-The system uses a retrieval-first approach so generated answers can remain tied to source material. Query expansion and reranking are intended to improve coverage and relevance, with the tradeoff of additional retrieval and processing complexity.
+### Conversational workflow
 
-## Results and current limitations
+LangGraph coordinates the conversational flow and memory across follow-up questions. FastAPI provides the application service layer, and MongoDB Atlas is used for stored application data.
 
-Verified quality metrics, deployment status, and supported literature sources have not yet been provided. This system is not presented as a clinical decision tool, and final medical conclusions should be verified with authoritative sources and qualified professionals.
+### Grounded responses
 
-## Future improvements
+Responses are designed to remain connected to retrieved literature through citations. The available notes do not specify citation validation behavior or the supported publication sources.
 
-- Add a retrieval and citation evaluation set
-- Measure answer faithfulness and source coverage
-- Document supported data sources
-- Add verification for source availability and freshness
-- Improve unsupported-answer and uncertainty handling
+## Engineering decisions and trade-offs
 
-## Links
+Combining query expansion, multiple retrieval methods, and reranking provides several points for improving search relevance, at the cost of additional processing and system complexity. Citation-aware generation is intended to make the evidence behind an answer visible; citations still need to be checked against the source material.
 
-- GitHub repository: Not provided
-- Live demo: Not provided
+## Results, limitations, and next steps
+
+Verified quality metrics, deployment status, supported literature sources, and source-freshness behavior have not been provided. No benchmark or clinical-use claim is made. This assistant is not a substitute for qualified medical advice or authoritative clinical guidance.
+
+Potential next steps include:
+
+- Document the supported literature sources and how they are updated.
+- Evaluate retrieval quality, source coverage, and citation correctness.
+- Assess faithfulness and uncertainty handling with a representative evaluation set.
+- Define how the assistant responds when evidence is missing or conflicting.

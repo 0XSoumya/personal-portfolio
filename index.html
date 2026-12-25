@@ -36,7 +36,7 @@
         </div>
         <div>
           <dt>Email</dt>
-          <dd><a id="profile-email" href="mailto:hello@yourdomain.com">hello@yourdomain.com</a></dd>
+          <dd><a id="profile-email">Not published</a></dd>
         </div>
       </dl>
       <div class="social-links" id="profile-socials" aria-label="Professional links"></div>
@@ -63,17 +63,35 @@
           <p id="profile-summary"></p>
           <div class="hero-actions" id="profile-actions"></div>
         </div>
+        <div class="network-card" aria-hidden="true">
+          <div class="network-label"><span class="status-dot"></span> Systems in motion</div>
+          <svg class="network-graphic" viewBox="0 0 420 300" role="presentation">
+            <g class="network-edges">
+              <path d="M52 75 142 126 226 54 342 102 270 216 142 126 95 238 270 216 370 244"/>
+              <path d="m226 54 44 162 72-114 28 142M52 75l43 163 177-22"/>
+            </g>
+            <g class="network-nodes">
+              <circle cx="52" cy="75" r="7"/><circle cx="142" cy="126" r="10"/>
+              <circle cx="226" cy="54" r="8"/><circle cx="342" cy="102" r="9"/>
+              <circle cx="270" cy="216" r="11"/><circle cx="95" cy="238" r="7"/>
+              <circle cx="370" cy="244" r="7"/>
+            </g>
+            <circle class="network-orbit" cx="210" cy="150" r="115"/>
+          </svg>
+          <div class="network-caption"><span>data</span><span>retrieval</span><span>generation</span></div>
+        </div>
+        </div>
         <div class="focus-card">
           <h3>Areas of focus</h3>
           <ul id="focus-list"></ul>
         </div>
-      </div>
     </section>
 
     <section class="page-section" id="skills" aria-labelledby="skills-title">
       <header class="section-header">
-        <p class="eyebrow">Technical stack</p>
+        <p class="eyebrow">Technical toolkit</p>
         <h2 id="skills-title">Skills</h2>
+        <p class="section-description">A broad set of engineering methods, technologies, and areas of exploration—grouped by how they fit together.</p>
       </header>
       <div class="skills-grid" id="skills-grid"></div>
     </section>
@@ -101,6 +119,10 @@
           <div class="timeline" id="experience-list"></div>
         </div>
       </div>
+      <div class="certifications-block">
+        <h3>Certifications</h3>
+        <div class="timeline" id="certification-list"></div>
+      </div>
     </section>
 
     <section class="page-section" id="contact" aria-labelledby="contact-title">
@@ -113,6 +135,10 @@
         <div class="contact-actions" id="contact-actions"></div>
       </div>
     </section>
+    <footer class="site-footer">
+      <span>Independent writing</span>
+      <a href="./articles.html">Browse articles <span aria-hidden="true">→</span></a>
+    </footer>
   </main>
 
   <noscript>This portfolio requires JavaScript to load its structured content.</noscript>

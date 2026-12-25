@@ -1,52 +1,53 @@
-# AI Pre-Interview Preparation Platform
+## Project overview
 
-## Overview
+The AI Pre-Interview Preparation Platform is designed to help candidates prepare for interviews with company- and role-specific context. It brings resume information, retrieval, and LLM-powered workflows together to produce an organized preparation report.
 
-The AI Pre-Interview Preparation Platform is a project focused on helping candidates prepare for interviews with company- and role-specific context. It combines resume understanding, retrieval, and LLM-powered workflows.
+The project explores how interview preparation can move beyond generic question lists by taking a candidate's background and target role into account.
 
-## Problem statement
+## Problem and goals
 
-General interview resources often do not reflect a candidate's resume or the specific requirements of a target role. This project explores how to organize relevant preparation material and turn it into a more structured workflow.
+General interview resources may not reflect a particular candidate's resume or the requirements of a target role. This project focuses on structuring those inputs and using them to guide a more relevant preparation workflow.
 
-## Motivation and objectives
+The documented goals are to:
 
-- Explore LLM-driven interview preparation workflows.
-- Use resume and role context to structure preparation.
-- Compare dense and sparse retrieval for relevant information.
-- Generate organized preparation reports.
+- Organize candidate context from a resume.
+- Bring company and role context into preparation prompts.
+- Retrieve useful information using both semantic and keyword search.
+- Generate a structured preparation report.
 
-## Architecture and technical approach
+## System architecture
 
-The project uses LangGraph for workflow orchestration, FastAPI for application services, and MongoDB for application data. Retrieval combines FAISS with Voyage AI embeddings and BM25 for hybrid search.
+The documented application uses **LangGraph** to coordinate workflow state, **FastAPI** for application services, and **MongoDB** for application data. Its retrieval design combines **FAISS** vector search over **Voyage AI** embeddings with **BM25** keyword retrieval.
 
-The overall workflow is organized around resume parsing, context retrieval, preparation generation, and structured reporting.
+At a high level, the preparation flow is organized around resume parsing, context retrieval, preparation generation, and structured reporting. Detailed deployment topology and external service configuration have not been provided.
 
-## Key implementation areas
+## Technical implementation
 
-- Resume parsing and structured candidate context
-- Company- and role-specific preparation prompts
-- Hybrid retrieval using FAISS, BM25, and embeddings
-- LangGraph workflow coordination
-- FastAPI service endpoints
-- MongoDB persistence
-- Structured interview preparation reporting
+### Candidate and role context
 
-## Engineering decisions
+Resume parsing is used to form structured candidate context. Company- and role-specific details are used to shape preparation prompts, so the generated preparation can reflect the intended interview context.
 
-Hybrid retrieval is used to evaluate both semantic similarity and exact keyword matching. LangGraph provides explicit workflow state and orchestration for the multi-step preparation process.
+### Hybrid retrieval
 
-## Results and current limitations
+The retrieval design combines FAISS-based dense search with BM25 sparse search. This pairs semantic matching with exact term matching; the available project notes do not include a measured comparison or retrieval benchmark.
 
-Verified project metrics and deployment status have not yet been provided. Retrieval quality, output consistency, and real-world performance should be measured before presenting benchmark claims.
+### Workflow and application services
 
-## Future improvements
+LangGraph coordinates the multi-step preparation workflow, while FastAPI exposes application services and MongoDB provides persistence. The output is described as a structured preparation report.
 
-- Add an evaluation set for retrieval and answer quality
-- Add source or evidence tracking
-- Improve report consistency and schema validation
-- Add verified usage, latency, and quality metrics
+## Engineering decisions and trade-offs
 
-## Links
+Hybrid retrieval was selected to cover both semantically related material and exact keywords. This introduces more components than using a single retrieval method and makes retrieval evaluation important.
 
-- GitHub repository: Not provided
-- Live demo: Not provided
+Explicit workflow orchestration makes the multi-step process easier to represent, while also requiring clear state and validation boundaries between steps.
+
+## Results, limitations, and next steps
+
+The available project information does not provide verified usage, quality, latency, or deployment results, so no performance claims are made here. The exact data sources and supported resume formats also need further documentation.
+
+Potential next steps include:
+
+- Create a representative evaluation set for retrieval and generated preparation.
+- Measure source relevance and answer grounding before making quality claims.
+- Add source or evidence references to generated report sections.
+- Validate the report structure and document supported input formats.

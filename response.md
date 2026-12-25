@@ -1,60 +1,35 @@
-# Portfolio Implementation Summary
+# Portfolio enhancement report
 
-## Summary
-Built a polished, responsive AI Engineer portfolio in vanilla HTML, CSS, and JavaScript.
+Implemented the portfolio content and experience enhancements without changing the static HTML/CSS/vanilla JS architecture. **No commits, pushes, or deployments were made.**
 
-## Architecture
-- JSON-driven profile, skills, education, experience, and projects
-- Markdown project case studies
-- Static project-detail views
-- Blog-ready metadata and content structure
-- GitHub Pages-compatible relative paths
+## Content architecture and publishing
 
-## Key decisions
-- Removed placeholder/fabricated experience and skill percentages
-- Removed the contact form
-- Omitted the unfinished blog navigation
-- Added clearly marked personal and project placeholders
-- Added accessible navigation and mobile profile controls
+Profile, skills, education, experience, certifications, projects, and article metadata are stored in JSON. Project case studies live in `content/projects/*.md`; independent articles live in `content/articles/*.md` and do not need a project association. Add projects through `data/projects.json` and articles through `data/posts.json`; optional dates, images, links, references, and related projects are omitted when unavailable. The shared Markdown renderer supports headings, lists, links, images, code, quotes, and tables, with unsafe content escaped or rejected.
 
-## Files
-Created:
-- `data/*.json`
-- `content/projects/*.md`
-- `content/blog/README.md`
-- `case-study.html`
-- `assets/js/case-study.js`
-- `assets/images/favicon.svg`
-- `assets/images/og-placeholder.svg`
-- `AGENTS.md`
-- `ARCHITECTURE.md`
-- `ROADMAP.md`
+## Skills inventory
 
-Removed obsolete template icon assets and replaced `index.html`, `style.css`, and `script.js`.
+Organized into nine JSON-managed categories, without proficiency bars or repeated skills:
 
-## Verification
-- Validated all JSON files
-- Checked JavaScript syntax
-- Checked local HTML references
-- Tested homepage, JSON, and case-study routes through a local HTTP server
-- Ran `git diff --check`
+- **Programming & data:** Python, C++, JavaScript, SQL, HTML, CSS, data manipulation and analysis, data processing and transformation.
+- **Machine learning & data science:** Machine Learning, Deep Learning, Natural Language Processing, Exploratory Data Analysis, data visualization, model development and experimentation, model evaluation.
+- **Generative AI & LLM engineering:** Large Language Models, Generative AI, Prompt Engineering, LLM Application Development, LangChain, LangGraph, RAG, embeddings, vector search, hybrid retrieval, reranking, query expansion, conversational memory, structured outputs, tool calling.
+- **Agentic AI & workflows:** AI Agents, Agentic Workflows, multi-step LLM workflows, tool integration, state management, workflow orchestration, conversational AI, Voice AI / Voice Agents.
+- **Evaluation & reliability:** LLM and RAG evaluation, retrieval quality, faithfulness and groundedness, evaluation and golden datasets, offline evaluation, online evaluation concepts, DeepEval, G-Eval, LangSmith, RAG Triad. The category clarifies that no unmeasured production evaluation results are claimed.
+- **Backend & application engineering:** FastAPI, REST APIs, Python backend development, MongoDB, MongoDB Atlas, authentication and API integration.
+- **Retrieval & document intelligence:** FAISS, BM25, Voyage AI, information retrieval, OCR, intelligent document processing, structured data extraction, document processing pipelines.
+- **Tools, infrastructure & deployment:** Git, GitHub, GitHub Pages, Docker, Render, Vercel, Google Colab, GitHub Codespaces, uv, Power BI.
+- **Additional tools & exposure:** Groq, Gemini, Mistral, LiveKit, Murf, n8n, Shopify.
 
-## Remaining placeholders
-- Name and initials
-- Email address
-- LinkedIn URL
-- Institution and graduation details
-- Employment or activity details
-- Project repository/demo URLs
-- Project screenshots
+## Projects, articles, and visual design
 
-## Running and deploying
-Run:
+Both existing projects now have refreshed case studies based on repository information, with explicit limitations and no invented metrics. The reusable template supports screenshot galleries, video, architecture diagrams, external links, and further reading. Missing visuals and URLs remain clearly marked or hidden. Independent articles have a separate listing and reading experience with category filtering and search.
 
-```bash
-python3 -m http.server 4173
-```
+Added a subtle animated SVG network, restrained hover/section transitions, and reduced-motion handling.
 
-Open `http://localhost:4173`.
+## Validation
 
-Enable GitHub Pages for the repository branch containing these files. No build step or backend is required.
+JavaScript syntax, JSON parsing, Markdown rendering and unsafe-URL handling, HTML structure, local asset/content paths, project metadata, and skill uniqueness checks passed. The site’s pages and content also returned successfully over a local HTTP server. **Browser-based viewport and console checks weren’t possible because no browser is installed in this environment.**
+
+## Remaining manual additions
+
+Verified name and profile details, email and LinkedIn URL, certification entries, project screenshots/diagrams/recordings and real repository or deployment links, and actual articles when ready. The existing `response.md` deletion was present before implementation and was left untouched until this report was requested.
